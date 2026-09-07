@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas 02 | Landing Page UI</title>
+    <link href="./src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+  </head>
+  <body class="font-poppins bg-slate-50">
+    <style>
+      * {
+        border: solid 1px;
+      }
+    </style>
+    <header
+      class="border-box flex justify-between items-center px-4 py-3 shadow-md"
+    >
+      <h1 class="text-3xl font-extrabold">
+        Food<span class="text-amber-500">.</span>
+      </h1>
+      <div class="flex items-center gap-2">
+        <!-- pfp -->
+        <div class="flex">
+          <i class="ph-fill ph-user-circle text-3xl"></i>
+        </div>
+        <!-- cta -->
+        <div class="flex"><button class="btn">Pesan Now</button></div>
+      </div>
+    </header>
+    <main class="border-box flex flex-col">
+      <!-- hero -->
+      <section
+        class="bg-amber-50/50 flex flex-col items-center px-4 py-3 gap-3"
+      >
+        <!-- hero image -->
+        <div class="w-[50vw] h-[50vw] rounded-full overflow-hidden">
+          <img
+            src="./asset/chef.avif"
+            class="w-full h-full object-cover object-center"
+            alt="Chef"
+          />
+        </div>
+        <!-- copyrighting -->
+        <div class="flex flex-col gap-2">
+          <h1 class="text-3xl font-bold">Welcome to the Food Restaurant.</h1>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptate
+            itaque architecto a accusamus optio ratione laudantium sit,
+            reprehenderit vero molestiae!
+          </p>
+        </div>
+      </section>
+      <!-- cards -->
+      <section class="flex flex-col border-box px-4 py-3 gap-4 items-center">
+        <div class="bg-white flex shadow-md p-3 gap-3 rounded-2xl">
+          <!-- image container -->
+          <div class="w-50 rounded-2xl overflow-hidden">
+            <img
+              src="./asset/fettucine-carbonara.jpg"
+              alt="Fettucine Carbonara"
+              class="card-img w-full h-full object-cover"
+            />
+          </div>
+          <!-- content-->
+          <div class="flex flex-col justify-between items-start gap-1">
+            <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
+            <p class="font-semibold text-amber-500">Rp24.000</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+            <button class="btn">Tambah ke Keranjang</button>
+          </div>
+        </div>
+        <div class="bg-white flex shadow-md p-3 gap-3 rounded-2xl">
+          <!-- image container -->
+          <div class="w-50 rounded-2xl overflow-hidden">
+            <img
+              src="./asset/fettucine-carbonara.jpg"
+              alt="Fettucine Carbonara"
+              class="card-img w-full h-full object-cover"
+            />
+          </div>
+          <!-- content-->
+          <div class="flex flex-col justify-between items-start gap-1">
+            <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
+            <p class="font-semibold text-amber-500">Rp24.000</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+            <button class="btn">Tambah ke Keranjang</button>
+          </div>
+        </div>
+        <div class="bg-white flex shadow-md p-3 gap-3 rounded-2xl">
+          <!-- image container -->
+          <div class="w-50 rounded-2xl overflow-hidden">
+            <img
+              src="./asset/fettucine-carbonara.jpg"
+              alt="Fettucine Carbonara"
+              class="card-img w-full h-full object-cover"
+            />
+          </div>
+          <!-- content-->
+          <div class="flex flex-col justify-between items-start gap-1">
+            <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
+            <p class="font-semibold text-amber-500">Rp24.000</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+            <button class="btn">Tambah ke Keranjang</button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer><p>Copyright &copy; 2026 Hiraki | All Rights Reserved</p></footer>
+  </body>
+</html>
