@@ -12,6 +12,7 @@
     --color-amber-500: oklch(76.9% 0.188 70.08);
     --color-amber-600: oklch(66.6% 0.179 58.318);
     --color-slate-50: oklch(98.4% 0.003 247.858);
+    --color-slate-600: oklch(44.6% 0.043 257.281);
     --color-slate-900: oklch(20.8% 0.042 265.755);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -19,6 +20,9 @@
     --text-xl--line-height: calc(1.75 / 1.25);
     --text-3xl: 1.875rem;
     --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --font-weight-extrabold: 800;
@@ -214,20 +218,14 @@
   .mt-20 {
     margin-top: calc(var(--spacing) * 20);
   }
-  .mt-25 {
-    margin-top: calc(var(--spacing) * 25);
-  }
-  .mt-30 {
-    margin-top: calc(var(--spacing) * 30);
+  .mb-10 {
+    margin-bottom: calc(var(--spacing) * 10);
   }
   .flex {
     display: flex;
   }
   .hidden {
     display: none;
-  }
-  .table {
-    display: table;
   }
   .h-\[50vw\] {
     height: 50vw;
@@ -249,12 +247,6 @@
   }
   .max-w-250 {
     max-width: calc(var(--spacing) * 250);
-  }
-  .border-collapse {
-    border-collapse: collapse;
-  }
-  .resize {
-    resize: both;
   }
   .flex-col {
     flex-direction: column;
@@ -323,6 +315,9 @@
   .py-5 {
     padding-block: calc(var(--spacing) * 5);
   }
+  .py-8 {
+    padding-block: calc(var(--spacing) * 8);
+  }
   .text-center {
     text-align: center;
   }
@@ -349,6 +344,10 @@
     --tw-font-weight: var(--font-weight-extrabold);
     font-weight: var(--font-weight-extrabold);
   }
+  .font-medium {
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+  }
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
@@ -359,20 +358,13 @@
   .text-amber-600 {
     color: var(--color-amber-600);
   }
-  .underline {
-    text-decoration-line: underline;
-  }
-  .shadow-\[0_-3px_20px_rgb\(0\,0\,0\,0\.1\)\] {
-    --tw-shadow: 0 -3px 20px var(--tw-shadow-color, rgb(0,0,0,0.1));
+  .shadow-\[0_-3px_10px_rgb\(0\,0\,0\,0\.1\)\] {
+    --tw-shadow: 0 -3px 10px var(--tw-shadow-color, rgb(0,0,0,0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
   .shadow-md {
     --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   @media (width >= 48rem) {
     .md\:mt-30 {
@@ -399,23 +391,33 @@
     .md\:flex-row-reverse {
       flex-direction: row-reverse;
     }
-    .md\:justify-center {
-      justify-content: center;
+    .md\:justify-between {
+      justify-content: space-between;
     }
-    .md\:gap-2 {
-      gap: calc(var(--spacing) * 2);
+    .md\:justify-evenly {
+      justify-content: space-evenly;
     }
-    .md\:gap-3 {
-      gap: calc(var(--spacing) * 3);
+    .md\:gap-1\.5 {
+      gap: calc(var(--spacing) * 1.5);
     }
     .md\:gap-8 {
       gap: calc(var(--spacing) * 8);
+    }
+    .md\:text-5xl {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    .md\:text-\[20px\] {
+      font-size: 20px;
     }
   }
 }
 @layer base {
   h1, h2 {
     color: var(--color-slate-900);
+  }
+  p {
+    color: var(--color-slate-600);
   }
 }
 .btn {
@@ -450,6 +452,9 @@
   @media (width >= 48rem) {
     padding: calc(var(--spacing) * 5);
   }
+}
+.text2 {
+  color: var(--color-slate-600);
 }
 @property --tw-border-style {
   syntax: "*";
@@ -525,11 +530,6 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-outline-style {
-  syntax: "*";
-  inherits: false;
-  initial-value: solid;
-}
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
@@ -549,7 +549,6 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-outline-style: solid;
     }
   }
 }

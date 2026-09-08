@@ -23,7 +23,7 @@
       } */
     </style>
     <header
-      class="bg-white w-full border-box flex justify-between items-center px-4 py-5 shadow-md fixed top-0"
+      class="bg-white w-full border-box flex justify-between items-center px-4 py-5 shadow-md fixed top-0 md:justify-evenly"
     >
       <h1 class="text-3xl font-extrabold">
         Food<span class="text-amber-500">.</span>
@@ -54,11 +54,11 @@
       </div>
     </header>
     <main
-      class="bg-slate-50 mt-25 border-box flex flex-col max-w-250 m-auto md:mt-30"
+      class="mt-20 mb-10 border-box flex flex-col max-w-250 m-auto md:mt-30"
     >
       <!-- hero -->
       <section
-        class="flex flex-col items-center px-5 py-3 gap-3 md:justify-center md:flex-row-reverse"
+        class="flex flex-col items-center px-5 py-3 gap-3 md:justify-between md:flex-row-reverse"
       >
         <!-- hero image -->
         <div
@@ -71,17 +71,16 @@
           />
         </div>
         <!-- copyrighting -->
-        <div class="flex flex-col gap-2 md:max-w-[50%]">
-          <h1 class="text-3xl font-bold">
+        <div class="flex flex-col gap-2 md:max-w-[50%] border-box py-8">
+          <h1 class="text-3xl font-bold md:text-5xl">
             Welcome to the
             <span class="font-black">
               Food<span class="text-amber-500">.</span> </span
             >&trade; Restaurant.
           </h1>
-          <p>
+          <p class="font-medium md:text-[20px]">
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptate
-            itaque architecto a accusamus optio ratione laudantium sit,
-            reprehenderit vero molestiae!
+            itaque architecto a accusamus optio ratione laudantium sit.
           </p>
         </div>
       </section>
@@ -99,7 +98,9 @@
             />
           </div>
           <!-- content-->
-          <div class="flex flex-col justify-between items-start gap-1 md:gap-3">
+          <div
+            class="flex flex-col justify-between items-start gap-1 md:gap-1.5"
+          >
             <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
             <p class="font-semibold text-amber-500">Rp24.000</p>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
@@ -116,7 +117,9 @@
             />
           </div>
           <!-- content-->
-          <div class="flex flex-col justify-between items-start gap-1 md:gap-3">
+          <div
+            class="flex flex-col justify-between items-start gap-1 md:gap-1.5"
+          >
             <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
             <p class="font-semibold text-amber-500">Rp24.000</p>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
@@ -133,7 +136,9 @@
             />
           </div>
           <!-- content-->
-          <div class="flex flex-col justify-between items-start gap-1 md:gap-3">
+          <div
+            class="flex flex-col justify-between items-start gap-1 md:gap-1.5"
+          >
             <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
             <p class="font-semibold text-amber-500">Rp24.000</p>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
@@ -143,7 +148,7 @@
       </section>
     </main>
     <footer
-      class="bg-white shadow-[0_-3px_20px_rgb(0,0,0,0.1)] flex justify-center text-center py-5 bottom-0"
+      class="bg-white shadow-[0_-3px_10px_rgb(0,0,0,0.1)] flex justify-center text-center py-5 bottom-0 font-medium"
     >
       <p>Copyright &copy; 2026 Food. | All Rights Reserved</p>
     </footer>
