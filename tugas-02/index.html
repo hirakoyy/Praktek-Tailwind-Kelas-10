@@ -16,18 +16,34 @@
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
     />
   </head>
-  <body class="font-poppins bg-slate-50">
+  <body class="flex flex-col bg-slate-50 font-poppins min-h-screen">
     <style>
-      * {
+      /* * {
         border: solid 1px;
-      }
+      } */
     </style>
     <header
-      class="border-box flex justify-between items-center px-4 py-3 shadow-md"
+      class="bg-white w-full border-box flex justify-between items-center px-4 py-5 shadow-md fixed top-0"
     >
       <h1 class="text-3xl font-extrabold">
         Food<span class="text-amber-500">.</span>
       </h1>
+      <nav class="hidden md:flex items items-center">
+        <ul class="flex items-center gap-5">
+          <li>
+            <a href="#" class="text-amber-600">Home</a>
+          </li>
+          <li>
+            <a href="#">Tentang Kami</a>
+          </li>
+          <li>
+            <a href="#">Menu</a>
+          </li>
+          <li>
+            <a href="#">Layanan</a>
+          </li>
+        </ul>
+      </nav>
       <div class="flex items-center gap-2">
         <!-- pfp -->
         <div class="flex">
@@ -37,13 +53,17 @@
         <div class="flex"><button class="btn">Pesan Now</button></div>
       </div>
     </header>
-    <main class="border-box flex flex-col">
+    <main
+      class="bg-slate-50 mt-25 border-box flex flex-col max-w-250 m-auto md:mt-30"
+    >
       <!-- hero -->
       <section
-        class="bg-amber-50/50 flex flex-col items-center px-4 py-3 gap-3"
+        class="flex flex-col items-center px-5 py-3 gap-3 md:justify-center md:flex-row-reverse"
       >
         <!-- hero image -->
-        <div class="w-[50vw] h-[50vw] rounded-full overflow-hidden">
+        <div
+          class="w-[50vw] h-[50vw] md:h-80 md:w-80 rounded-full overflow-hidden"
+        >
           <img
             src="./asset/chef.avif"
             class="w-full h-full object-cover object-center"
@@ -51,8 +71,13 @@
           />
         </div>
         <!-- copyrighting -->
-        <div class="flex flex-col gap-2">
-          <h1 class="text-3xl font-bold">Welcome to the Food Restaurant.</h1>
+        <div class="flex flex-col gap-2 md:max-w-[50%]">
+          <h1 class="text-3xl font-bold">
+            Welcome to the
+            <span class="font-black">
+              Food<span class="text-amber-500">.</span> </span
+            >&trade; Restaurant.
+          </h1>
           <p>
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptate
             itaque architecto a accusamus optio ratione laudantium sit,
@@ -61,10 +86,12 @@
         </div>
       </section>
       <!-- cards -->
-      <section class="flex flex-col border-box px-4 py-3 gap-4 items-center">
-        <div class="bg-white flex shadow-md p-3 gap-3 rounded-2xl">
+      <section
+        class="flex flex-col border-box px-5 py-3 my-5 gap-4 md:gap-8 items-center md:flex-row"
+      >
+        <div class="card">
           <!-- image container -->
-          <div class="w-50 rounded-2xl overflow-hidden">
+          <div class="w-50 rounded-2xl overflow-hidden md:w-full">
             <img
               src="./asset/fettucine-carbonara.jpg"
               alt="Fettucine Carbonara"
@@ -72,16 +99,16 @@
             />
           </div>
           <!-- content-->
-          <div class="flex flex-col justify-between items-start gap-1">
+          <div class="flex flex-col justify-between items-start gap-1 md:gap-3">
             <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
             <p class="font-semibold text-amber-500">Rp24.000</p>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
             <button class="btn">Tambah ke Keranjang</button>
           </div>
         </div>
-        <div class="bg-white flex shadow-md p-3 gap-3 rounded-2xl">
+        <div class="card">
           <!-- image container -->
-          <div class="w-50 rounded-2xl overflow-hidden">
+          <div class="w-50 rounded-2xl overflow-hidden md:w-full">
             <img
               src="./asset/fettucine-carbonara.jpg"
               alt="Fettucine Carbonara"
@@ -89,16 +116,16 @@
             />
           </div>
           <!-- content-->
-          <div class="flex flex-col justify-between items-start gap-1">
+          <div class="flex flex-col justify-between items-start gap-1 md:gap-3">
             <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
             <p class="font-semibold text-amber-500">Rp24.000</p>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
             <button class="btn">Tambah ke Keranjang</button>
           </div>
         </div>
-        <div class="bg-white flex shadow-md p-3 gap-3 rounded-2xl">
+        <div class="card">
           <!-- image container -->
-          <div class="w-50 rounded-2xl overflow-hidden">
+          <div class="w-50 rounded-2xl overflow-hidden md:w-full">
             <img
               src="./asset/fettucine-carbonara.jpg"
               alt="Fettucine Carbonara"
@@ -106,7 +133,7 @@
             />
           </div>
           <!-- content-->
-          <div class="flex flex-col justify-between items-start gap-1">
+          <div class="flex flex-col justify-between items-start gap-1 md:gap-3">
             <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
             <p class="font-semibold text-amber-500">Rp24.000</p>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
@@ -115,6 +142,10 @@
         </div>
       </section>
     </main>
-    <footer><p>Copyright &copy; 2026 Hiraki | All Rights Reserved</p></footer>
+    <footer
+      class="bg-white shadow-[0_-3px_20px_rgb(0,0,0,0.1)] flex justify-center text-center py-5 bottom-0"
+    >
+      <p>Copyright &copy; 2026 Food. | All Rights Reserved</p>
+    </footer>
   </body>
 </html>

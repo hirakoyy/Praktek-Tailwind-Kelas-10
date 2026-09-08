@@ -9,7 +9,9 @@
     @apply text-slate-900;
   }
 }
-
 .btn {
-  @apply bg-amber-500 text-white rounded-[10px] px-4 py-1.5 hover:bg-amber-600;
+  @apply bg-amber-500 text-white rounded-[10px] px-4 py-1.5 hover:bg-amber-600 md:self-center md:py-3;
+}
+.card {
+  @apply bg-white flex shadow-md p-3 gap-3 rounded-2xl md:flex-col md:p-5;
 }
