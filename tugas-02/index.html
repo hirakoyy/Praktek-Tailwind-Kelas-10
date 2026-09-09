@@ -1,4 +1,5 @@
 <!doctype html>
+
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,26 +8,29 @@
     <link href="./src/output.css" rel="stylesheet" />
     <link
       rel="stylesheet"
-      type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
     />
     <link
       rel="stylesheet"
-      type="text/css"
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
     />
   </head>
-  <body class="flex flex-col bg-slate-50 font-poppins min-h-screen">
+
+  <body class="flex min-h-screen flex-col bg-slate-50 font-poppins">
+    <!-- Header -->
     <header
-      class="bg-white w-full border-box flex justify-between items-center px-4 py-5 shadow-md fixed top-0 md:justify-evenly"
+      class="fixed top-0 z-10 flex w-full items-center justify-between border-box bg-white px-4 py-5 shadow-md md:justify-evenly"
     >
+      <!-- Logo -->
       <h1 class="text-3xl font-extrabold">
         Food<span class="text-amber-500">.</span>
       </h1>
-      <nav class="hidden md:flex items items-center">
+
+      <!-- Navigation -->
+      <nav class="hidden items-center md:flex">
         <ul class="flex items-center gap-5">
           <li>
-            <a href="#" class="text-amber-600 nav-btn">Home</a>
+            <a href="#" class="nav-btn text-amber-600">Home</a>
           </li>
           <li>
             <a href="#" class="nav-btn">Tentang Kami</a>
@@ -39,111 +43,121 @@
           </li>
         </ul>
       </nav>
+
+      <!-- User + CTA -->
       <div class="flex items-center gap-2">
-        <!-- pfp -->
-        <div class="flex">
-          <i class="ph-fill ph-user-circle text-3xl"></i>
-        </div>
-        <!-- cta -->
-        <div class="flex"><button class="btn">Pesan Now</button></div>
+        <i class="ph-fill ph-user-circle text-3xl"></i>
+
+        <button class="btn">Pesan Now</button>
       </div>
     </header>
-    <main
-      class="mt-20 mb-10 border-box flex flex-col max-w-250 m-auto md:mt-30"
-    >
-      <!-- hero -->
+
+    <!-- Main -->
+    <main class="mx-auto mt-20 mb-10 flex max-w-250 flex-col md:mt-30">
+      <!-- Hero -->
       <section
-        class="flex flex-col items-center px-5 py-3 gap-3 md:justify-between md:flex-row-reverse"
+        class="flex flex-col items-center gap-3 px-5 py-3 md:flex-row-reverse md:justify-between"
       >
-        <!-- hero image -->
+        <!-- Hero Image -->
         <div
-          class="w-[50vw] h-[50vw] md:h-80 md:w-80 rounded-full overflow-hidden"
+          class="h-[50vw] w-[50vw] overflow-hidden rounded-full md:h-80 md:w-80"
         >
           <img
             src="./asset/chef.webp"
-            class="w-full h-full object-cover object-center"
             alt="Chef"
+            class="h-full w-full object-cover object-center"
           />
         </div>
-        <!-- copyrighting -->
-        <div class="flex flex-col gap-2 md:max-w-[50%] border-box py-8">
+
+        <!-- Hero Content -->
+        <div class="flex flex-col gap-2 py-8 md:max-w-[50%]">
           <h1 class="text-3xl font-bold md:text-5xl">
             Welcome to the
             <span class="font-black">
-              Food<span class="text-amber-500">.</span> </span
-            >&trade; Restaurant.
+              Food<span class="text-amber-500">.</span>
+            </span>
+            &trade; Restaurant.
           </h1>
+
           <p class="font-medium md:text-[20px]">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptate
-            itaque architecto a accusamus optio ratione laudantium sit.
+            Enjoy delicious, freshly prepared dishes made with quality
+            ingredients and served with a passion for great food.
           </p>
         </div>
       </section>
-      <!-- cards -->
+
+      <!-- Menu Cards -->
       <section
-        class="flex flex-col border-box px-5 py-3 my-5 gap-4 md:gap-8 items-center md:flex-row"
+        class="flex flex-col gap-4 px-5 py-3 my-5 md:flex-row md:items-stretch md:gap-8"
       >
-        <div class="card">
-          <!-- image container -->
-          <div class="w-50 rounded-2xl overflow-hidden md:w-full">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="w-50 overflow-hidden rounded-2xl md:w-full">
             <img
-              src="./asset/fettucine-carbonara.webp"
-              alt="Fettucine Carbonara"
-              class="card-img w-full h-full object-cover"
+              src="./asset/pizza.webp"
+              alt="Pizza Margherita"
+              class="card-img h-full w-full object-cover"
             />
           </div>
-          <!-- content-->
-          <div
-            class="flex flex-col justify-between items-start gap-1 md:gap-1.5"
-          >
-            <h2 class="font-bold text-xl">Pizza Margherita</h2>
+
+          <div class="flex flex-1 flex-col items-start gap-1 md:gap-1.5">
+            <h2 class="text-xl font-bold">Pizza Margherita</h2>
+
             <p class="font-semibold text-amber-500">Rp25.000</p>
+
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            <button class="btn">Tambah ke Keranjang</button>
+
+            <button class="btn mt-auto">Tambah ke Keranjang</button>
           </div>
-        </div>
-        <div class="card">
-          <!-- image container -->
-          <div class="w-50 rounded-2xl overflow-hidden md:w-full">
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card md:min-h-105">
+          <div class="w-50 overflow-hidden rounded-2xl md:w-full">
             <img
               src="./asset/beef-wellington.webp"
               alt="Beef Wellington"
-              class="card-img w-full h-full object-cover"
+              class="card-img h-full w-full object-cover"
             />
           </div>
-          <!-- content-->
-          <div
-            class="flex flex-col justify-between items-start gap-1 md:gap-1.5"
-          >
-            <h2 class="font-bold text-xl">Beef Wellington</h2>
+
+          <div class="flex flex-1 flex-col items-start gap-1 md:gap-1.5">
+            <h2 class="text-xl font-bold">Beef Wellington</h2>
+
             <p class="font-semibold text-amber-500">Rp30.000</p>
+
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            <button class="btn">Tambah ke Keranjang</button>
+
+            <button class="btn mt-auto">Tambah ke Keranjang</button>
           </div>
-        </div>
-        <div class="card">
-          <!-- image container -->
-          <div class="w-50 rounded-2xl overflow-hidden md:w-full">
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="w-50 overflow-hidden rounded-2xl md:w-full">
             <img
-              src="./asset/pizza.webp"
-              alt="Pizza"
-              class="card-img w-full h-full object-cover"
+              src="./asset/fettucine-carbonara.webp"
+              alt="Fettuccine Carbonara"
+              class="card-img h-full w-full object-cover"
             />
           </div>
-          <!-- content-->
-          <div
-            class="flex flex-col justify-between items-start gap-1 md:gap-1.5"
-          >
-            <h2 class="font-bold text-xl">Fettucine Carbonara</h2>
+
+          <div class="flex flex-1 flex-col items-start gap-1 md:gap-1.5">
+            <h2 class="text-xl font-bold">Fettuccine Carbonara</h2>
+
             <p class="font-semibold text-amber-500">Rp24.000</p>
+
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
-            <button class="btn">Tambah ke Keranjang</button>
+
+            <button class="btn mt-auto">Tambah ke Keranjang</button>
           </div>
-        </div>
+        </article>
       </section>
     </main>
+
+    <!-- Footer -->
     <footer
-      class="bg-white shadow-[0_-3px_10px_rgb(0,0,0,0.1)] flex justify-center text-center py-5 bottom-0 font-medium"
+      class="mt-auto flex justify-center bg-white py-5 text-center font-medium shadow-[0_-3px_10px_rgb(0,0,0,0.1)]"
     >
       <p>Copyright &copy; 2026 Food. | All Rights Reserved</p>
     </footer>

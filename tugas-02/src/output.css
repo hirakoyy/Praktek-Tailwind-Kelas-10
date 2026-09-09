@@ -190,35 +190,20 @@
   .top-0 {
     top: 0px;
   }
-  .bottom-0 {
-    bottom: 0px;
+  .z-10 {
+    z-index: 10;
   }
-  .container {
-    width: 100%;
-    @media (width >= 40rem) {
-      max-width: 40rem;
-    }
-    @media (width >= 48rem) {
-      max-width: 48rem;
-    }
-    @media (width >= 64rem) {
-      max-width: 64rem;
-    }
-    @media (width >= 80rem) {
-      max-width: 80rem;
-    }
-    @media (width >= 96rem) {
-      max-width: 96rem;
-    }
-  }
-  .m-auto {
-    margin: auto;
+  .mx-auto {
+    margin-inline: auto;
   }
   .my-5 {
     margin-block: calc(var(--spacing) * 5);
   }
   .mt-20 {
     margin-top: calc(var(--spacing) * 20);
+  }
+  .mt-auto {
+    margin-top: auto;
   }
   .mb-10 {
     margin-bottom: calc(var(--spacing) * 10);
@@ -249,6 +234,9 @@
   }
   .max-w-250 {
     max-width: calc(var(--spacing) * 250);
+  }
+  .flex-1 {
+    flex: 1;
   }
   .flex-col {
     flex-direction: column;
@@ -374,6 +362,9 @@
     .md\:h-80 {
       height: calc(var(--spacing) * 80);
     }
+    .md\:min-h-105 {
+      min-height: calc(var(--spacing) * 105);
+    }
     .md\:w-80 {
       width: calc(var(--spacing) * 80);
     }
@@ -388,6 +379,9 @@
     }
     .md\:flex-row-reverse {
       flex-direction: row-reverse;
+    }
+    .md\:items-stretch {
+      align-items: stretch;
     }
     .md\:justify-between {
       justify-content: space-between;
@@ -455,6 +449,7 @@
 }
 .card {
   display: flex;
+  flex: 1;
   gap: calc(var(--spacing) * 3);
   border-radius: var(--radius-2xl);
   background-color: var(--color-white);
@@ -467,9 +462,6 @@
   @media (width >= 48rem) {
     padding: calc(var(--spacing) * 5);
   }
-}
-.text2 {
-  color: var(--color-slate-600);
 }
 @property --tw-font-weight {
   syntax: "*";
