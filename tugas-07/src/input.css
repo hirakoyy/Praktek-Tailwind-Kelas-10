@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts */
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  /* Colors */
+  --color-ivory: #f8f6f0;
+  --color-linen: #e8e3d8;
+  --color-sage: #dce5d7;
+  --color-olive: #a8b39d;
+  --color-forest: #3b4234;
+  --color-charcoal: #33382f;
+
+  /* Radius */
+  --radius-card: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply m-0 bg-ivory font-body text-base leading-relaxed text-charcoal antialiased;
+  }
+
+  h1,
+  h2 {
+    @apply font-display font-medium leading-tight;
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  button {
+    @apply cursor-pointer;
+    font: inherit;
+  }
+
+  img {
+    @apply block max-w-full;
+  }
+
+  ul {
+    @apply m-0 list-none p-0;
+  }
+}
+
+@utility container-page {
+  @apply mx-auto w-full max-w-7xl px-5 md:px-8 lg:px-16;
+}
+
+@utility section-spacing {
+  @apply py-16 md:py-24;
+}
+
+@utility eyebrow {
+  @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-olive;
+}
+
+@utility caption {
+  @apply text-[13px] leading-relaxed text-stone-500;
+}
+
+@utility btn {
+  @apply inline-flex min-h-13 items-center justify-center gap-3 rounded-md px-7 text-sm font-semibold uppercase tracking-widest transition-colors duration-300;
+}

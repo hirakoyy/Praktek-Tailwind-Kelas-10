@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUMIÈRE — Thoughtful Skincare for Everyday Rituals</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"
+    />
+  </head>
+  <body class="bg-ivory text-charcoal">
+    <header class="w-full">
+      <div class="container-page flex h-20 items-center justify-between">
+        <a href="#" class="font-display text-3xl font-semibold tracking-wide"
+          >LUMIÈRE</a
+        >
+        <nav class="hidden font-body text-sm md:block">
+          <ul class="flex items-center justify-center gap-10">
+            <li>
+              <a href="#collection" class="transition-colors hover:text-olive"
+                >Shop</a
+              >
+            </li>
+            <li>
+              <a href="#philosophy" class="transition-colors hover:text-olive"
+                >Our Philosophy</a
+              >
+            </li>
+            <li>
+              <a href="#testimonials" class="transition-colors hover:text-olive"
+                >Journal</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <button class="flex items-center gap-2 text-xl">
+          <i class="ph ph-handbag"></i>
+          <span class="text-xs">(0)</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section
+        class="container-page grid items-center gap-10 py-16 md:py-20 lg:grid-cols-2 lg:gap-16"
+      >
+        <div class="flex flex-col items-start gap-6">
+          <p class="eyebrow">
+            Botanical Essentials <span class="text-olive">•</span> Formulated in
+            Small Batches
+          </p>
+          <h1
+            class="max-w-xl text-5xl font-medium leading-[1.05] sm:text-6xl lg:text-7xl"
+          >
+            A little more care. A little less complexity.
+          </h1>
+          <p class="max-w-md text-base leading-7 text-charcoal/75">
+            Thoughtful skincare for your daily routine. Four gentle,
+            fragrance-free formulas designed to support your skin barrier
+            without the guesswork.
+          </p>
+          <a
+            href="#collection"
+            class="btn bg-forest text-ivory hover:bg-charcoal"
+            >Explore the collection <i class="ph ph-arrow-right"></i
+          ></a>
+        </div>
+        <div class="overflow-hidden rounded-card">
+          <img
+            src="./assets/hero-image.jpg"
+            alt="LUMIÈRE skincare collection"
+            class="h-full w-full object-cover"
+          />
+        </div>
+      </section>
+
+      <hr class="border-linen" />
+
+      <section id="collection" class="container-page section-spacing">
+        <hgroup class="mb-12 flex flex-col items-center gap-3 text-center">
+          <p class="eyebrow">Our collection</p>
+          <h2 class="text-4xl font-medium sm:text-5xl">
+            Your daily essentials
+          </h2>
+        </hgroup>
+        <div
+          class="grid grid-cols-1 gap-6 min-[480px]:grid-cols-2 lg:grid-cols-4"
+        >
+          <article
+            class="flex h-full flex-col overflow-hidden rounded-card bg-white"
+          >
+            <img
+              src="./assets/gentle-cleanser.jpg"
+              alt="Gentle Cleanser"
+              class="aspect-3/4 w-full object-cover"
+            />
+            <div class="desc flex flex-1 flex-col p-5">
+              <div class="mb-3 flex items-center justify-between gap-2">
+                <h3 class="text-xl font-semibold">Gentle Cleanser</h3>
+                <p class="shrink-0 text-sm font-semibold">$24</p>
+              </div>
+              <p class="caption">
+                Low-foam oat & chamomile wash that lifts impurities without
+                stripping moisture.
+              </p>
+              <button
+                class="mt-6 min-h-11 w-full rounded-md border border-forest px-4 text-sm font-semibold transition-colors hover:bg-forest hover:text-ivory"
+              >
+                Add to bag
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="flex h-full flex-col overflow-hidden rounded-card bg-white"
+          >
+            <img
+              src="./assets/radiance-serum.jpg"
+              alt="Radiance Serum"
+              class="aspect-3/4 w-full object-cover"
+            />
+            <div class="desc flex flex-1 flex-col p-5">
+              <div class="mb-3 flex items-center justify-between gap-2">
+                <h3 class="text-xl font-semibold">Radiance Serum</h3>
+                <p class="shrink-0 text-sm font-semibold">$42</p>
+              </div>
+              <p class="caption">
+                Stabilized vitamin C and botanical squalane to brighten and calm
+                uneven tone.
+              </p>
+              <button
+                class="mt-6 min-h-11 w-full rounded-md border border-forest px-4 text-sm font-semibold transition-colors hover:bg-forest hover:text-ivory"
+              >
+                Add to bag
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="flex h-full flex-col overflow-hidden rounded-card bg-white"
+          >
+            <img
+              src="./assets/daily-moisturizer.jpg"
+              alt="Daily Moisturizer"
+              class="aspect-3/4 w-full object-cover"
+            />
+            <div class="desc flex flex-1 flex-col p-5">
+              <div class="mb-3 flex items-center justify-between gap-2">
+                <h3 class="text-xl font-semibold">Daily Moisturizer</h3>
+                <p class="shrink-0 text-sm font-semibold">$36</p>
+              </div>
+              <p class="caption">
+                Whipped ceramide and shea emulsion for lasting, breathable
+                barrier hydration.
+              </p>
+              <button
+                class="mt-6 min-h-11 w-full rounded-md border border-forest px-4 text-sm font-semibold transition-colors hover:bg-forest hover:text-ivory"
+              >
+                Add to bag
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="flex h-full flex-col overflow-hidden rounded-card bg-white"
+          >
+            <img
+              src="./assets/mineral-spf-30.jpg"
+              alt="Mineral SPF 30"
+              class="aspect-3/4 w-full object-cover"
+            />
+            <div class="desc flex flex-1 flex-col p-5">
+              <div class="mb-3 flex items-center justify-between gap-2">
+                <h3 class="text-xl font-semibold">Mineral SPF 30</h3>
+                <p class="shrink-0 text-sm font-semibold">$32</p>
+              </div>
+              <p class="caption">
+                Sheer non-nano zinc shield with a soft satin finish and zero
+                white cast.
+              </p>
+              <button
+                class="mt-6 min-h-11 w-full rounded-md border border-forest px-4 text-sm font-semibold transition-colors hover:bg-forest hover:text-ivory"
+              >
+                Add to bag
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <hr class="border-linen" />
+
+      <section
+        id="philosophy"
+        class="container-page section-spacing grid items-center gap-10 lg:grid-cols-2 lg:gap-16"
+      >
+        <img
+          src="./assets/philosophy-image.jpg"
+          alt="LUMIÈRE skincare philosophy"
+          class="aspect-4/3 w-full rounded-card object-cover"
+        />
+        <div class="flex flex-col gap-8">
+          <hgroup class="flex flex-col gap-3">
+            <p class="eyebrow">Our philosophy</p>
+            <h2 class="text-4xl font-medium sm:text-5xl">
+              Skincare, stripped back to what matters.
+            </h2>
+          </hgroup>
+          <dl class="divide-y divide-linen border-y border-linen">
+            <div class="py-5">
+              <dt class="mb-2 font-display text-2xl font-semibold">
+                Thoughtful formulas
+              </dt>
+              <dd class="text-sm leading-7 text-charcoal/75">
+                Every ingredient earns its place. We pair clinically proven
+                actives with calming botanicals, free from synthetic fragrance
+                and unnecessary fillers.
+              </dd>
+            </div>
+            <div class="py-5">
+              <dt class="mb-2 font-display text-2xl font-semibold">
+                Everyday rituals
+              </dt>
+              <dd class="text-sm leading-7 text-charcoal/75">
+                Consistent, unhurried care outperforms ten-step trends. Four
+                tactile essentials made to anchor your morning and evening
+                routine.
+              </dd>
+            </div>
+            <div class="py-5">
+              <dt class="mb-2 font-display text-2xl font-semibold">
+                Less but better
+              </dt>
+              <dd class="text-sm leading-7 text-charcoal/75">
+                Housed in recyclable frosted glass and refillable vessels,
+                crafted in small batches to minimize waste and preserve potency.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="testimonials" class="bg-sage section-spacing">
+        <div class="container-page">
+          <hgroup class="mb-12 flex flex-col items-center gap-3 text-center">
+            <p class="eyebrow">Community notes</p>
+            <h2 class="text-4xl font-medium sm:text-5xl">
+              What our customers say
+            </h2>
+          </hgroup>
+          <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+            <blockquote
+              class="flex flex-col justify-between gap-8 rounded-card border border-olive/40 bg-ivory p-6"
+            >
+              <p class="text-sm leading-7">
+                "Switching to just these four steps completely calmed my
+                reactive skin. The Daily Moisturizer feels like silk and never
+                pills under makeup."
+              </p>
+              <footer class="flex flex-col gap-1 border-t border-linen pt-4">
+                <span class="text-sm font-semibold">Claire Moreau</span>
+                <span class="caption">Daily Moisturizer</span>
+              </footer>
+            </blockquote>
+            <blockquote
+              class="flex flex-col justify-between gap-8 rounded-card border border-olive/40 bg-ivory p-6"
+            >
+              <p class="text-sm leading-7">
+                "Finally a mineral sunscreen that disappears into deeper skin
+                tones without a chalky cast. I actually look forward to putting
+                it on every morning."
+              </p>
+              <footer class="flex flex-col gap-1 border-t border-linen pt-4">
+                <span class="text-sm font-semibold">Hannah Sato</span>
+                <span class="caption">Mineral SPF 30</span>
+              </footer>
+            </blockquote>
+            <blockquote
+              class="flex flex-col justify-between gap-8 rounded-card border border-olive/40 bg-ivory p-6"
+            >
+              <p class="text-sm leading-7">
+                "The Gentle Cleanser and Radiance Serum simplified my entire
+                shelf. My skin looks brighter, rested, and balanced even in dry
+                winter air."
+              </p>
+              <footer class="flex flex-col gap-1 border-t border-linen pt-4">
+                <span class="text-sm font-semibold">Elena Vance</span>
+                <span class="caption">Radiance Serum</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-forest px-5 py-20 text-center text-ivory md:py-24">
+        <div class="mx-auto flex max-w-2xl flex-col items-center gap-6">
+          <p class="eyebrow text-sage">The complete routine</p>
+          <h2 class="text-4xl font-medium sm:text-5xl lg:text-6xl">
+            Make room for a gentler routine.
+          </h2>
+          <p class="max-w-lg text-sm leading-7 text-ivory/75">
+            Begin with all four daily essentials, thoughtfully formulated to
+            work in quiet harmony.
+          </p>
+          <a href="#collection" class="btn bg-ivory text-forest hover:bg-linen"
+            >Shop the essentials <i class="ph ph-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-ivory py-12">
+      <div class="container-page">
+        <div
+          class="flex flex-col gap-8 border-b border-linen pb-8 md:flex-row md:items-center md:justify-between"
+        >
+          <div>
+            <p class="font-display text-3xl font-semibold tracking-wide">
+              LUMIÈRE
+            </p>
+            <p class="mt-1 text-sm text-charcoal/65">
+              Thoughtful skincare for daily rituals.
+            </p>
+          </div>
+          <nav class="font-body text-sm">
+            <ul class="flex flex-wrap gap-x-6 gap-y-3">
+              <li><a href="#collection" class="hover:text-olive">Shop</a></li>
+              <li>
+                <a href="#philosophy" class="hover:text-olive"
+                  >Our Philosophy</a
+                >
+              </li>
+              <li>
+                <a href="#testimonials" class="hover:text-olive">Journal</a>
+              </li>
+              <li>
+                <a href="#philosophy" class="hover:text-olive">Ingredients</a>
+              </li>
+              <li><a href="#" class="hover:text-olive">Contact</a></li>
+            </ul>
+          </nav>
+          <div class="flex items-center gap-4 text-xl">
+            <a href="#" class="hover:text-olive"
+              ><i class="ph ph-instagram-logo"></i
+            ></a>
+            <a href="#" class="hover:text-olive"
+              ><i class="ph ph-envelope"></i
+            ></a>
+          </div>
+        </div>
+        <div
+          class="flex flex-col gap-4 pt-6 text-xs text-charcoal/60 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <p>&copy; 2026 LUMIÈRE Skincare. All rights reserved.</p>
+          <div class="flex gap-6">
+            <a href="#" class="hover:text-charcoal">Privacy</a>
+            <a href="#" class="hover:text-charcoal">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
